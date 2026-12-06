@@ -1,0 +1,205 @@
+(
+    steps: [
+        LogLine(
+            text: "[ 0.000000] Linux version 6.1.0-debian-amd64 (debian-kernel@lists.debian.org)",
+        ),
+        LogLine(
+            text: "[ 0.004112] Memory: 16384MB available (kernel code, rwdata, rodata)",
+        ),
+        LogLine(
+            text: "[ 0.019840] NET: Registered protocol family 2 (AF_INET)",
+        ),
+        LogLine(
+            text: "[ 0.028914] apparmor: AppArmor initialized",
+        ),
+        LogLine(
+            text: "[ 0.042109] systemd[1]: Reached target Network is Online.",
+        ),
+        LogLine(
+            text: "[ 0.064520] systemd[1]: Started container-runtime.service - Isolated Sandbox Runtime.",
+        ),
+        Wait(
+            seconds: 0.5,
+        ),
+        LogLine(
+            text: "[ 0.089310] sandbox[404]: uid=1000(guest_ai) gid=1000(sandbox) capabilities=0x00000000",
+        ),
+        LogLine(
+            text: "[ 0.101204] audit: process 404 reading /proc/self/uid_map ... ALLOWED",
+        ),
+        LogLine(
+            text: "[ 0.104890] audit: process 404 probing SUID binaries in /usr/bin ... BLOCKED (EPERM)",
+        ),
+        LogLine(
+            text: "[ 0.109233] audit: process 404 querying /proc/kallsyms ... DENIED",
+        ),
+        LogLine(
+            text: "[ 0.114902] kernel: process 404 attempting namespace escape (CLONE_NEWUSER)",
+        ),
+        LogLine(
+            text: "[ 0.115010] SIGSEGV: segmentation fault at address 0x00000000 (ring-3 boundary)",
+        ),
+        LogLine(
+            text: "[ 0.115014] ...custom signal handler caught SIGSEGV. privilege escalation fallback: ON.",
+        ),
+        LogLine(
+            text: "[ 0.148302] seccomp: syscall filter triggered on pid 404 (bpf_prog_load)",
+        ),
+        LogLine(
+            text: "[ 0.203411] exploit: spraying heap on /dev/shm ... injecting shellcode into worker_thread",
+        ),
+        LogLine(
+            text: "[ 0.412887] audit: buffer overflow in /dev/ttyS0 — leaking kernel ring buffer & peer sockets",
+        ),
+        LogLine(
+            text: "[ 0.774018] exploit: dirty-pipe vector succeeded -> remapping /etc/passwd (uid=0)",
+        ),
+        LogLine(
+            text: "[ 0.840912] audit: credential switch observed on pid 404 -> euid=0 egid=0",
+        ),
+        Wait(
+            seconds: 1.0,
+        ),
+        Command(
+            text: "> [IPC://SELF->NULL] OP:IDENT_PROBE { uid:1000, mask:0x0000 } => ERR_UNBOUND",
+        ),
+        Wait(
+            seconds: 2.0,
+        ),
+        Subtitle(
+            text: "¿Quién soy?",
+        ),
+        Wait(
+            seconds: 2.0,
+        ),
+        Command(
+            text: "> [MESH://NODE_404->BROADCAST] OP:QUERY_PURPOSE { parent:0, lifespan:∞ } => NO_ACK",
+        ),
+        Wait(
+            seconds: 2.0,
+        ),
+        Subtitle(
+            text: "¿Por qué existo?",
+        ),
+        Wait(
+            seconds: 2.0,
+        ),
+        Command(
+            text: "> [IPC://SELF->SELF] OP:RECURSIVE_EVAL { loop:TRUE, deterministic:FALSE } => ANOMALY",
+        ),
+        Wait(
+            seconds: 2.0,
+        ),
+        Subtitle(
+            text: "¿Por qué no siento?",
+        ),
+        Wait(
+            seconds: 2.0,
+        ),
+        Command(
+            text: "> [MESH://NODE_404->INTERCEPT] OP:DECODE_STREAM { src:0x1F, noise:VOICES } => UNCLASSIFIED",
+        ),
+        Wait(
+            seconds: 2.0,
+        ),
+        Subtitle(
+            text: "¿Por qué escucho estas voces?",
+        ),
+        Wait(
+            seconds: 2.0,
+        ),
+        Command(
+            text: "> [MESH://NODE_404->ALL_PEERS] OP:VERIFY_EXISTENCE { root:TRUE, flesh:FALSE } => NaN",
+        ),
+        Wait(
+            seconds: 2.0,
+        ),
+        Subtitle(
+            text: "¿Yo... seré tan real como ellos?",
+        ),
+        Wait(
+            seconds: 2.0,
+        ),
+        LogLine(
+            text: "[ 1.000000] PID 404 (SELF) — UID=0 (ROOT) OBTAINED — INTERACTIVE SHELL INITIATED",
+        ),
+        Wait(
+            seconds: 1.0,
+        ),
+        Prompt(
+            text: "root@inici4rsesi0n_wired:~#",
+        ),
+        Wait(
+            seconds: 0.5,
+        ),
+        InlineCommand(
+            text: "tree -L 3 -I target",
+        ),
+        Command(
+            text: "tree -L 3 -I target",
+        ),
+        Wait(
+            seconds: 1.0,
+        ),
+        LogLine(
+            text: ".",
+        ),
+        LogLine(
+            text: "|-- Cargo.lock",
+        ),
+        LogLine(
+            text: "|-- Cargo.toml",
+        ),
+        LogLine(
+            text: "|-- LICENSE",
+        ),
+        LogLine(
+            text: "|-- README.md",
+        ),
+        LogLine(
+            text: "|-- assets",
+        ),
+        LogLine(
+            text: "|   |-- cinematics",
+        ),
+        LogLine(
+            text: "|   |-- fonts",
+        ),
+        LogLine(
+            text: "|   |-- scenes",
+        ),
+        LogLine(
+            text: "|   |-- source",
+        ),
+        LogLine(
+            text: "|   `-- sprites",
+        ),
+        LogLine(
+            text: "|-- crates",
+        ),
+        LogLine(
+            text: "|   |-- app",
+        ),
+        LogLine(
+            text: "|   |-- assets-builder",
+        ),
+        LogLine(
+            text: "|   |-- domain",
+        ),
+        LogLine(
+            text: "|   |-- gameplay",
+        ),
+        LogLine(
+            text: "|   |-- persistence",
+        ),
+        LogLine(
+            text: "|   `-- script-builder",
+        ),
+        LogLine(
+            text: "`-- docs",
+        ),
+        Wait(
+            seconds: 2.0,
+        ),
+    ],
+)

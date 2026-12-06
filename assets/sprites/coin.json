@@ -1,0 +1,15 @@
+{
+  "format": "spritebox",
+  "version": 1,
+  "atlas": {
+    "image": "assets/sprites/coin.png",
+    "size": [10, 10],
+    "padding": 1,
+    "sprites": {
+      "coin": [1, 1, 8, 8]
+    },
+    "panels": {}
+  },
+  "animations": {},
+  "groups": {}
+}

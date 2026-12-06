@@ -1,0 +1,8 @@
+[licenses]
+allow = ["MIT", "Apache-2.0", "BSD-3-Clause", "GPL-3.0-or-later"]
+confidence-threshold = 0.8
+[bans]
+deny = []
+[advisories]
+vulnerability = "deny"
+unmaintained = "warn"

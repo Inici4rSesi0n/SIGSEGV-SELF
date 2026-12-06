@@ -1,0 +1,53 @@
+{
+  "format": "spritebox",
+  "version": 1,
+  "atlas": {
+    "image": "assets/sprites/hero.png",
+    "size": [18, 126],
+    "padding": 1,
+    "sprites": {
+      "walk_down_1": [1, 1, 16, 16],
+      "walk_down_2": [1, 19, 16, 16],
+      "walk_up_1": [1, 37, 16, 16],
+      "walk_up_2": [1, 55, 16, 16],
+      "walk_side_1": [1, 73, 16, 16],
+      "walk_side_2": [1, 1, 16, 16],
+      "walk_right_1": [1, 91, 16, 16],
+      "walk_right_2": [1, 109, 16, 16],
+      "walk_left_1": [1, 73, 16, 16],
+      "walk_left_2": [1, 1, 16, 16]
+    },
+    "panels": {}
+  },
+  "animations": {
+    "walk_down": {
+      "loop": true,
+      "frames": [
+        {"sprite": "walk_down_1", "rect": [1, 1, 16, 16], "ticks": 10, "flip_x": false, "flip_y": false},
+        {"sprite": "walk_down_2", "rect": [1, 19, 16, 16], "ticks": 10, "flip_x": false, "flip_y": false}
+      ]
+    },
+    "walk_up": {
+      "loop": true,
+      "frames": [
+        {"sprite": "walk_up_1", "rect": [1, 37, 16, 16], "ticks": 10, "flip_x": false, "flip_y": false},
+        {"sprite": "walk_up_2", "rect": [1, 55, 16, 16], "ticks": 10, "flip_x": false, "flip_y": false}
+      ]
+    },
+    "walk_left": {
+      "loop": true,
+      "frames": [
+        {"sprite": "walk_left_1", "rect": [1, 73, 16, 16], "ticks": 10, "flip_x": false, "flip_y": false},
+        {"sprite": "walk_left_2", "rect": [1, 1, 16, 16], "ticks": 10, "flip_x": false, "flip_y": false}
+      ]
+    },
+    "walk_right": {
+      "loop": true,
+      "frames": [
+        {"sprite": "walk_right_1", "rect": [1, 91, 16, 16], "ticks": 10, "flip_x": false, "flip_y": false},
+        {"sprite": "walk_right_2", "rect": [1, 109, 16, 16], "ticks": 10, "flip_x": false, "flip_y": false}
+      ]
+    }
+  },
+  "groups": {}
+}
