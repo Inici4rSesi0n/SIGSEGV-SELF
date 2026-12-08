@@ -9,3 +9,4 @@ authors.workspace = true
 bevy.workspace = true
 domain.workspace = true
 bevy_common_assets.workspace = true
+rand.workspace = true

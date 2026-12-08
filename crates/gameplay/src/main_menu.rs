@@ -111,6 +111,7 @@ fn handle_menu_input(
     keys: Res<ButtonInput<KeyCode>>,
     mut state: ResMut<MenuState>,
     mut next_state: ResMut<NextState<GameState>>,
+    mut app_exit: MessageWriter<AppExit>,
 ) {
     timer.0.tick(time.delta());
     let mut move_down = false;
@@ -139,7 +140,7 @@ fn handle_menu_input(
     }
     if keys.just_pressed(KeyCode::Enter) {
         if state.selected_index == 6 {
-            std::process::exit(0);
+            app_exit.write(AppExit::Success);
         }
         next_state.set(GameState::InGame);
     }

@@ -9,8 +9,19 @@ struct DbPool(persistence::PgPool);
 fn check_db(pool: Res<DbPool>) {
     info!("Database pool size: {}", pool.0.size());
 }
+#[derive(Component)]
+struct Menu2DCamera;
 fn setup_camera(mut commands: Commands) {
-    commands.spawn(Camera2d);
+    commands.spawn((
+        Camera2d,
+        Camera { order: 0, ..default() },
+        Menu2DCamera,
+    ));
+}
+fn despawn_2d_camera_on_ingame(mut commands: Commands, q: Query<Entity, With<Menu2DCamera>>) {
+    for entity in &q {
+        commands.entity(entity).despawn();
+    }
 }
 fn debug_cinematic(sequences: Res<Assets<CinematicSequence>>) {
     if !sequences.is_empty() {
@@ -43,10 +54,20 @@ fn main() {
                 })
         )
         .init_state::<gameplay::GameState>()
-        .add_plugins((gameplay::GameplayPlugin, gameplay::CinematicPlugin, gameplay::MainMenuPlugin))
+        .add_plugins((
+            gameplay::GameplayPlugin, 
+            gameplay::CinematicPlugin, 
+            gameplay::MainMenuPlugin, 
+            gameplay::InventoryPlugin,
+            gameplay::World3DPlugin, 
+            gameplay::Player3DPlugin,
+            gameplay::Units3DPlugin,        // <--- FALTABA
+            gameplay::Interaction3DPlugin   // <--- FALTABA
+        ))
         .insert_resource(DbPool(pool))
-        .insert_resource(ClearColor(Color::srgb(0.04, 0.04, 0.12)))
+        .insert_resource(ClearColor(Color::srgb(0.02, 0.02, 0.05)))
         .add_systems(Startup, (check_db, setup_camera))
+        .add_systems(OnEnter(gameplay::GameState::InGame), despawn_2d_camera_on_ingame)
         .add_systems(Update, debug_cinematic)
         .run();
 }
