@@ -1,0 +1,22 @@
+palette ground
+ . transparent
+ k #1a1c29
+ d #2b2e42
+ c #0f111a
+sprite floor_0 16x16 palette=ground
+ kkkkkkkkkkkkkkkk
+ kddddddddddddddk
+ kdccccccccccccdk
+ kdckkkkkkkkkkcdk
+ kdckddddddddkcdk
+ kdckdkkkkkkdkcdk
+ kdckdkccccdkdkdk
+ kdckdkckkkdkdkdk
+ kdckdkckkkdkdkdk
+ kdckdkccccdkdkdk
+ kdckdkkkkkkdkcdk
+ kdckddddddddkcdk
+ kdckkkkkkkkkkcdk
+ kdccccccccccccdk
+ kddddddddddddddk
+ kkkkkkkkkkkkkkkk
