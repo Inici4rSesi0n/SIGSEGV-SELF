@@ -244,6 +244,7 @@ name = "assets-builder"
 version = "0.1.0"
 dependencies = [
  "spritebox",
+ "walkdir",
 ]
 
 [[package]]
@@ -2766,6 +2767,7 @@ dependencies = [
  "bevy",
  "bevy_common_assets",
  "domain",
+ "rand 0.8.8",
 ]
 
 [[package]]

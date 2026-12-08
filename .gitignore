@@ -1,3 +1,9 @@
 /target
 .env
 *.log
+tmp/
+**/tmp/
+*.swp
+*.swo
+*~
+.DS_Store
